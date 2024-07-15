@@ -35,7 +35,9 @@ itcli ip
 
 ---
 
-# IP Config The `ip config` command retrieves information about your IP configuration.
+# IP Config
+
+The `ip config` command retrieves information about your IP configuration.
 
 ## Usage
 
