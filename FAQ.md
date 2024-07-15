@@ -8,7 +8,7 @@ InternetTest CLI is a command-line tool that provides network diagnostic feature
 
 ### How do I install InternetTest CLI?
 
-Please refer to our [Installation Guide](/Installation) for detailed instructions on how to install InternetTest CLI on Windows, macOS, and Linux.
+Please refer to our [Installation Guide](Installation) for detailed instructions on how to install InternetTest CLI on Windows, macOS, and Linux.
 
 ### How do I update InternetTest CLI?
 
@@ -24,11 +24,11 @@ This will check for updates and provide information on how to update if a new ve
 
 ### The command I ran didn't produce any output. What should I do?
 
-Ensure that you have entered the command correctly and that you are using the correct parameters and options. If the issue persists, check for errors in the syntax and consult the [Command Reference](/Home#commands) for guidance. It also possible that the command you ran requires elevated permissions or that it is not supported on your platform.
+Ensure that you have entered the command correctly and that you are using the correct parameters and options. If the issue persists, check for errors in the syntax and consult the [Command Reference](Home#commands) for guidance. It also possible that the command you ran requires elevated permissions or that it is not supported on your platform.
 
 ### I received an error message. How can I resolve it?
 
-Error messages can provide clues about what went wrong. Check the message for specific details and refer to the relevant command page or the [Troubleshooting](./Troubleshooting) section.
+Error messages can provide clues about what went wrong. Check the message for specific details and refer to the relevant command page.
 
 ### How do I report a bug?
 

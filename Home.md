@@ -39,7 +39,7 @@ To install InternetTest CLI, download the file corresponding to your platform:
 
 Once you have downloaded and extracted the file, you can run the CLI in a terminal.
 
-For more detailed installation instructions, please visit the [Installation Guide](./Installation).
+For more detailed installation instructions, please visit the [Installation Guide](Installation).
 
 ## Usage
 
@@ -56,49 +56,49 @@ itcli [command] [...]
 
 Gets DNS information about a domain name.
 
-[Read more about the `dns` command](/DNS-Command)
+[Read more about the `dns` command](DNS-Command)
 
 ### downdetector
 
 Checks if a website is down.
 
-[Read more about the `downdetector` command](/DownDetector-Command)
+[Read more about the `downdetector` command](DownDetector-Command)
 
 ### ip
 
 Retrieves information about your public IP address. Subcommands: `ip config`, `ip locate`.
 
-[Read more about the `ip` command](/IP-Commands)
+[Read more about the `ip` command](IP-Commands)
 
 ### ping
 
 Makes a ping request to a URL.
 
-[Read more about the `ping` command](/Ping-Command)
+[Read more about the `ping` command](Ping-Command)
 
 ### request
 
 Makes a request to the specified resource.
 
-[Read more about the `request` command](/Request-Command)
+[Read more about the `request` command](Request-Command)
 
 ### trace
 
 Executes a traceroute for a provided website.
 
-[Read more about the `trace` command](/Trace-Command)
+[Read more about the `trace` command](Trace-Command)
 
 ### update
 
 Checks if a newer version of InternetTest CLI is available.
 
-[Read more about the `update` command](/Update-Command)
+[Read more about the `update` command](Update-Command)
 
 ### wifi password
 
 Retrieves your saved WiFi passwords.
 
-[Read more about the `wifi password` command](/WiFi-Command)
+[Read more about the `wifi password` command](WiFi-Command)
 
 ## Contributing
 
