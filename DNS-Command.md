@@ -8,13 +8,13 @@ itcli dns <site> [options]
 
 ## Parameters
 
-- **site**: The URL of the site for which DNS information is to be retrieved.
+-   **site**: The URL of the site for which DNS information is to be retrieved.
 
 ## Options
 
-- `-a` or `--advanced`: Display all information for Whois. Default: `False`.
-- `-r` or `--record-types`: Only display the provided record types. See the table below for choices and descriptions.
-- `-h` or `--help`: Shows help text.
+-   `-a` or `--advanced`: Display all information for Whois. Default: `False`.
+-   `-r` or `--record-types`: Only display the provided record types. See the table below for choices and descriptions.
+-   `-h` or `--help`: Shows help text.
 
 ## Record Types
 
@@ -80,3 +80,43 @@ To get specific DNS record types for a domain, such as `A` and `MX` records:
 ```sh
 itcli dns example.com --record-types A MX
 ```
+
+---
+
+# DNS Cache
+
+> [!WARNING]  
+> This command is only available on Windows.
+
+The `dns cache` command allows you to view the DNS cache stored on your device.
+
+## Usage
+
+```sh
+itcli dns cache [options]
+```
+
+## Options
+
+-   `-c` or `--clear`: Clears the DNS cache. Default: `False`.
+-   `-h` or `--help`: Shows help text.
+
+## Examples
+
+### View DNS Cache
+
+To view the DNS cache:
+
+```sh
+itcli dns cache
+```
+
+### Clear DNS Cache
+
+To clear the DNS cache:
+
+```sh
+itcli dns cache --clear
+```
+
+You will then be prompted to confirm this action as it cannot be undone. Press <kbd>Y</kbd> to proceed or <kbd>N</kbd> to cancel.

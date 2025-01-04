@@ -9,7 +9,7 @@ itcli ip [command] [...]
 
 ## Options
 
-- `-h` or `--help`: Shows help text.
+-   `-h` or `--help`: Shows help text.
 
 ## Commands
 
@@ -47,7 +47,7 @@ itcli ip config [options]
 
 ## Options
 
-- `-h` or `--help`: Shows help text.
+-   `-h` or `--help`: Shows help text.
 
 ## Example
 
@@ -71,12 +71,22 @@ itcli ip locate <ip> [options]
 
 ## Parameters
 
-- **ip**: The IP address to locate.
+-   **ip**: The IP address to locate.
 
 ## Options
 
-- `-m` or `--map`: Only shows the link to see the approximate location on a map. Default: `False`.
-- `-h` or `--help`: Shows help text.
+-   `-m` or `--map`: Only shows the link to see the approximate location on a map. Default: `False`.
+-   `-p` or `--provider`: Shows help text. The map provider to use.
+-   `-z` or `--zoom`: The zoom level of the map. Default: "12".
+-   `-h` or `--help`: Shows help text.
+
+## Map providers
+
+-   Google
+-   Here
+-   Microsoft
+-   OpenStreetMap (_default_)
+-   Yandex
 
 ## Examples
 
@@ -94,4 +104,28 @@ To get only the link to the approximate location on a map:
 
 ```sh
 itcli ip locate 8.8.8.8 --map
+```
+
+### Use custom provider
+
+To use a custom map provider:
+
+```sh
+itcli ip locate 8.8.8.8 -m -p Google
+```
+
+### Change Zoom Level
+
+To change the zoom level of the map:
+
+```sh
+itcli ip locate 8.8.8.8 -z 15
+```
+
+### Customized map URL output
+
+You can then customize the generated link to the map by changing the provider and zoom level:
+
+```sh
+itcli ip locate 8.8.8.8 -m -p Google -z 15
 ```

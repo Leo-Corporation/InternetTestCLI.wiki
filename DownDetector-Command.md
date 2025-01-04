@@ -1,18 +1,23 @@
-The `downdetector` command checks if a specified website is down.
+The `downdetector` command checks if specified websites are down.
 
 ## Usage
 
 ```sh
-itcli downdetector <site> [options]
+itcli downdetector <sites> [options]
 ```
 
 ## Parameters
 
-- **site**: The URL of the site to check for availability.
+-   **sites**: The URLs of the sites to check for availability.
 
 ## Options
 
-- `-h` or `--help`: Shows help text.
+-   `-f` or `--filepath`: Add this flag to specify to InternetTest CLI that you provided a file instead of a list of URLs. Default: `False`.
+-   `-h` or `--help`: Shows help text.
+
+## File format
+
+To use a file instead of passing the list of URLs as arguments, the file should contain one URL per line.
 
 ## Examples
 
@@ -22,4 +27,24 @@ To check if a website is down:
 
 ```sh
 itcli downdetector example.com
+```
+
+### Multiple websites
+
+```sh
+itcli downdetector example.com example2.com example3.com
+```
+
+### Text/CSV File
+
+```sh
+itcli downdetector C:/yourfile.txt --filepath
+```
+
+### Text file format
+
+```txt
+example.com
+example2.com
+example3.com
 ```
